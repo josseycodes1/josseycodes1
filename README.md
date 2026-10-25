@@ -41,12 +41,13 @@ I help teams build and launch MVPs by:
 
 | Product | Description |
 |---------|-------------|
-| **Declutah** | Secondary market listing platform for decluttered items, with location-based filtering to connect buyers and sellers nearby |
-| **iDonatio** | Corporate donation platform connecting donors and donees with real-time donation visibility and administrative tooling |
-| **LegalWatchDog** | AI-powered regulatory intelligence platform that monitors regulatory sources, detects changes, and delivers AI-summarized insights in real time |
-| **Proattire** | Fashion commerce platform connecting buyers with bespoke and ready-to-wear fashion creators |
-| **MNC** | Mentoring and coaching platform that helps learners feel seen, track their growth, and learn at their own pace |
-
+| [**Declutah**](PASTE_DECLUTAH_URL_HERE) | Secondary market listing platform for decluttered items, with location-based filtering to connect buyers and sellers nearby |
+| [**Exceed**](PASTE_EXCEED_URL_HERE) | PASTE_ONE_LINE_EXCEED_DESCRIPTION_HERE |
+| [**SCopyTrade**](https://www.scopytrade.com/) | Non-custodial, decentralized crypto copy-trading platform that lets users automatically mirror verified traders via API |
+| [**iDonatio**](https://www.idonatio.com/) | Corporate donation platform connecting donors and donees with real-time donation visibility and administrative tooling |
+| [**LegalWatchDog**] | AI-powered regulatory intelligence platform that monitors regulatory sources, detects changes, and delivers AI-summarized insights in real time |
+| [**Proattire**] | Fashion commerce platform connecting buyers with bespoke and ready-to-wear fashion creators |
+| [**MNC**] | Mentoring and coaching platform that helps learners feel seen, track their growth, and learn at their own pace |
 ---
 
 ## Tech Stack
